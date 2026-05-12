@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JHALA EMITRA - Jio MNP Offer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#001b5e,#0057ff);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:460px;
+    background:white;
+    border-radius:24px;
+    padding:28px;
+    box-shadow:0 12px 35px rgba(0,0,0,0.25);
+    animation:fadeIn 0.7s ease;
+    position:relative;
+    overflow:hidden;
+}
+
+.container::before{
+    content:"";
+    position:absolute;
+    width:180px;
+    height:180px;
+    background:rgba(37,99,235,0.08);
+    border-radius:50%;
+    top:-70px;
+    right:-70px;
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.logo{
+    text-align:center;
+    margin-bottom:15px;
+    position:relative;
+    z-index:2;
+}
+
+.jio-logo{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    background:#0057ff;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:0 auto 12px;
+    font-size:28px;
+    font-weight:700;
+    box-shadow:0 8px 20px rgba(0,87,255,0.35);
+}
+
+.logo h1{
+    color:#0f172a;
+    font-size:30px;
+    font-weight:700;
+}
+
+.logo p{
+    color:#475569;
+    font-size:13px;
+    margin-top:4px;
+}
+
+.offer-box{
+    background:linear-gradient(135deg,#0057ff,#0039a6);
+    color:white;
+    border-radius:18px;
+    padding:18px;
+    margin-bottom:22px;
+    box-shadow:0 10px 20px rgba(0,87,255,0.25);
+    animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+    0%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.01);
+    }
+    100%{
+        transform:scale(1);
+    }
+}
+
+.offer-box h2{
+    text-align:center;
+    font-size:24px;
+    margin-bottom:12px;
+}
+
+.offer-box ul{
+    padding-left:18px;
+    line-height:2;
+    font-size:14px;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.title h2{
+    color:#1e293b;
+    font-size:22px;
+}
+
+.title span{
+    color:#64748b;
+    font-size:14px;
+}
+
+.input-box{
+    margin-bottom:16px;
+}
+
+.input-box label{
+    display:block;
+    margin-bottom:6px;
+    font-size:14px;
+    color:#334155;
+    font-weight:500;
+}
+
+.input-box input,
+.input-box select,
+.input-box textarea{
+    width:100%;
+    padding:13px;
+    border:1px solid #cbd5e1;
+    border-radius:14px;
+    outline:none;
+    font-size:15px;
+    transition:0.3s;
+    background:#f8fafc;
+}
+
+.input-box input:focus,
+.input-box select:focus,
+.input-box textarea:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 10px rgba(37,99,235,0.2);
+    background:white;
+}
+
+textarea{
+    resize:none;
+    height:80px;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:16px;
+    background:linear-gradient(135deg,#0057ff,#0039a6);
+    color:white;
+    font-size:17px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+    margin-top:8px;
+}
+
+button:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 20px rgba(0,87,255,0.3);
+}
+
+.success{
+    display:none;
+    margin-top:18px;
+    background:#dcfce7;
+    color:#166534;
+    padding:14px;
+    border-radius:12px;
+    text-align:center;
+    font-weight:600;
+    animation:pop 0.5s ease;
+}
+
+@keyframes pop{
+    0%{
+        transform:scale(0.5);
+        opacity:0;
+    }
+    100%{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+.info-box{
+    margin-top:20px;
+    background:#eff6ff;
+    border-left:5px solid #2563eb;
+    padding:14px;
+    border-radius:12px;
+    color:#1e3a8a;
+    font-size:13px;
+    line-height:1.8;
+}
+
+.footer{
+    text-align:center;
+    margin-top:22px;
+    font-size:13px;
+    color:#64748b;
+    line-height:1.8;
+}
+
+.footer b{
+    color:#0f172a;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="logo">
+
+    <div class="jio-logo">
+        Jio
+    </div>
+
+    <h1>JHALA EMITRA</h1>
+    <p>Jio MNP Registration Portal</p>
+</div>
+
+<div class="offer-box">
+    <h2>🔥 MNP महा धमाका ऑफर 🔥</h2>
+
+    <ul>
+        <li>✅ 1 साल के लिए FREE Incoming</li>
+        <li>✅ ₹349 का FREE Recharge</li>
+        <li>✅ 1 महीने का FREE Unlimited 5G Internet</li>
+        <li>✅ 1 महीने का FREE Hotstar Plan</li>
+    </ul>
+</div>
+
+<div class="title">
+    <h2>SIM Port Registration</h2>
+    <span>Fill all details carefully</span>
+</div>
+
+<form id="mnpForm">
+
+<div class="input-box">
+<label>Full Name</label>
+<input type="text" id="name" required>
+</div>
+
+<div class="input-box">
+<label>Mobile Number</label>
+<input type="tel" id="number" maxlength="10" required>
+</div>
+
+<div class="input-box">
+<label>Aadhar Number</label>
+<input type="text" id="aadhar" maxlength="12" required>
+</div>
+
+<div class="input-box">
+<label>Current SIM Company</label>
+<select id="company" required>
+<option value="">Choose Company</option>
+<option>Airtel</option>
+<option>VI</option>
+<option>BSNL</option>
+<option>Others</option>
+</select>
+</div>
+<div class="input-box">
+<label>Field Executive</label>
+
+<select id="teammember" required>
+<option value="">Select Team Member</option>
+
+<option>Mangal Meena</option>
+<option>Vishal Gayri</option>
+<option>Bharat Singh</option>
+<option>Kishor Meena</option>
+<option>Yuvraj Singh</option>
+<option>Anil Kumar</option>
+<option>Mani Lal</option>
+<option>Natwar Lal</option>
+
+</select>
+</div>
+<div class="input-box">
+<label>Address</label>
+<textarea id="address" required></textarea>
+</div>
+
+<div class="input-box">
+<label>Date of MNP</label>
+<input type="date" id="mnpdate" required>
+</div>
+
+<button type="submit">Submit Details</button>
+
+<div class="success" id="successMsg">
+✅ Submit Successfully
+</div>
+
+</form>
+
+<div class="info-box">
+<b>Important Information:</b><br>
+• Porting process may take 24-48 hours.<br>
+• Please keep your Aadhar linked mobile active.<br>
+• Offer valid for limited time only.<br>
+• Team JHALA EMITRA will contact you after submission.
+</div>
+
+<div class="footer">
+<b>JHALA EMITRA</b><br>
+Arnod, Pratapgarh Rajasthan 312615<br>
+📞 +91 93513 24116
+</div>
+
+</div>
+
+<script>
+
+const scriptURL = "https://script.google.com/macros/s/AKfycbykDvQnyOXt_NeMY6PVkpko92zDfJ3R567aoxhCjeYYun609HDvZSw2c_PsTlZg7Znj/exec";
+
+document.getElementById("mnpForm").addEventListener("submit", async function(e){
+
+e.preventDefault();
+
+const data = {
+    name: document.getElementById("name").value,
+    number: document.getElementById("number").value,
+    aadhar: document.getElementById("aadhar").value,
+    company: document.getElementById("company").value,
+    address: document.getElementById("address").value,
+    mnpdate: document.getElementById("mnpdate").value,
+    teammember: document.getElementById("teammember").value
+};
+try{
+
+await fetch(scriptURL,{
+    method:"POST",
+    body:JSON.stringify(data)
+});
+
+document.getElementById("successMsg").style.display="block";
+
+document.getElementById("mnpForm").reset();
+
+setTimeout(()=>{
+    document.getElementById("successMsg").style.display="none";
+},3000);
+
+}catch(error){
+    alert("Something went wrong!");
+}
+
+});
+
+</script>
+
+</body>
+</html>
